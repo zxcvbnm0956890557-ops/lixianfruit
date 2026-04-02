@@ -1,0 +1,3 @@
+git remote add origin https://github.com/zxcvbnm0956890557-ops/lixianfruit.git
+ git branch -M main 
+git push -u origin main
